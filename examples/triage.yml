@@ -1,0 +1,26 @@
+# maint-bot example workflow — copy to .github/workflows/triage.yml
+name: Triage
+
+on:
+  issues:
+    types: [opened, reopened]
+  pull_request:
+    types: [opened, reopened]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: EfeAliErenKuyucu/maint-bot@v1
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: enables LLM-enhanced summaries through any OpenAI-compatible API.
+          # Without it, maint-bot works with deterministic rules only.
+          api_key: ${{ secrets.OPENAI_API_KEY }}
+          model: gpt-4o-mini
+          # For local models: base_url: http://localhost:11434/v1, api_key: ollama

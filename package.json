@@ -1,0 +1,34 @@
+{
+  "name": "maint-bot",
+  "version": "0.1.0",
+  "description": "Open-source maintainer bot: auto-labels issues and PRs, finds duplicates, summarizes, and drafts a first response. Works as a GitHub Action and a CLI. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "maint-bot": "bin/maint-bot.js"
+  },
+  "files": [
+    "index.js",
+    "action.yml",
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "triage": "node bin/maint-bot.js triage"
+  },
+  "keywords": [
+    "github-action",
+    "open-source",
+    "maintainers",
+    "triage",
+    "issues",
+    "pull-requests",
+    "codex"
+  ]
+}

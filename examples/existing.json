@@ -1,0 +1,14 @@
+[
+  {
+    "number": 3,
+    "title": "Crash when config file is empty",
+    "body": "The parser fails when the config file is empty.",
+    "state": "open"
+  },
+  {
+    "number": 4,
+    "title": "Add dark mode to the dashboard",
+    "body": "Would be nice to have a dark theme.",
+    "state": "open"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "number": 12,
+  "title": "Parser crashes on empty config file",
+  "body": "Running with an empty config throws an error:\n\n```\nError: unexpected token\n```\n\nExpected it to fall back to defaults.",
+  "isPullRequest": false
+}
