@@ -10,6 +10,8 @@ Triage bot for open-source maintainers. When an issue or pull request is opened,
 
 Zero dependencies, deterministic by default, and optional LLM enhancement through any OpenAI-compatible endpoint. Runs as a GitHub Action or a CLI.
 
+**Live demo:** see [issue #1](https://github.com/EfeAliErenKuyucu/maint-bot/issues/1) for the label and comment maint-bot applied to itself.
+
 ```text
 $ maint-bot triage --title "Parser crashes on empty config file" \
     --body "Running with an empty config throws an error." \
